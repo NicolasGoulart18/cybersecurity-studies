@@ -12,4 +12,15 @@
 - Segurança do perimetro de rede
     - Firewalls e detecção de intrusão
     - Evitam acessos externos nao autorizados;
-    
+- Segurança da rede interna
+    - Criptografia dos dados em trânsito 
+    - NAC e ACLs controlam o acesso interno
+- Segurança de host
+    - Antívirus e correção do sistema 
+    - Prevençaõ de intrusao em disppositivos
+- Segurança de dados
+    - Criptografias de dados em repouso;
+    -  Gerenciamento de direitos digitais;
+- Educação do usuario
+    - Ensinar a evitar ameaças como phishing
+    - Melhor a postura de segurança da empresa           
